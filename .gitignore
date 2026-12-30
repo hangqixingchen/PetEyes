@@ -1,0 +1,45 @@
+# 构建产物
+**/bin/
+**/obj/
+**/dist/
+**/.home/
+*.pdb
+*.user
+*.suo
+*.dll
+*.exe
+
+# 本地运行数据与对话备份
+chat.json
+chat.json.*
+*.safety-backup
+config.json
+ledger.json
+settings.json
+_m.json
+_q*.json
+_q*.sse
+*.sse
+_test-*.json
+*.test.json
+*.log
+*.bak
+*.bak-*
+*.tmp
+
+# 生成的工坊包
+PetEyes.VPet/workshop/PetEyes/
+
+# 密钥与环境变量
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+gh-token.txt
+gh-token*
+
+# 编辑器
+.vs/
+.vscode/
+.idea/
