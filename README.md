@@ -4,8 +4,7 @@
   <img src="docs/screenshots/preview.png" alt="PetEyes 图标" width="120">
 </p>
 
-给 [VPet](https://store.steampowered.com/app/1920960/) 加一双“眼睛”和一张“网”的 Windows 插件：
-每隔一会儿瞄一眼屏幕、主动说句话；空闲时自己找活干；还能联网回答实时问题、管理表情包。
+适用于 Steam 免费游戏[《虚拟桌宠模拟器》](https://store.steampowered.com/app/1920960/)（VPet）的第三方 MOD。它每隔几分钟瞄一眼你的屏幕，用一句 1~12 字的短话主动搭话；空闲时自己挑活干；遇到需要实时信息的问题，会先判断要不要联网，再查资料并把来源一起给你。还附带一个内置本地代理，让 DeepSeek 聊天类 MOD 也能获得屏幕上下文、联网和记忆压缩能力；另有表情包管理面板，支持导入图片和调整发送间隔。
 
 <p>
   <strong>平台</strong> Windows 10/11 &nbsp;·&nbsp;
